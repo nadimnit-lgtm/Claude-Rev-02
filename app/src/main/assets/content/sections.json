@@ -1,0 +1,184 @@
+{
+  "version_name": "Revision 02",
+  "sections": [
+    {
+      "key": "quranic_duas",
+      "label": "Quranic Duas",
+      "type": "Dua",
+      "count": 51
+    },
+    {
+      "key": "daily_life_duas",
+      "label": "Daily Life Duas",
+      "type": "Dua",
+      "count": 42
+    },
+    {
+      "key": "dua",
+      "label": "Dua",
+      "type": "Dua",
+      "count": 19
+    },
+    {
+      "key": "morning_azkar",
+      "label": "Morning Azkar",
+      "type": "Azkar",
+      "count": 11
+    },
+    {
+      "key": "evening_azkar",
+      "label": "Evening Azkar",
+      "type": "Azkar",
+      "count": 6
+    },
+    {
+      "key": "after_salah_azkar",
+      "label": "After Salah Azkar",
+      "type": "Azkar",
+      "count": 11
+    },
+    {
+      "key": "before_sleep_azkar",
+      "label": "Before Sleep Azkar",
+      "type": "Azkar",
+      "count": 6
+    },
+    {
+      "key": "azkar",
+      "label": "Azkar",
+      "type": "Azkar",
+      "count": 9
+    },
+    {
+      "key": "protection_ruqyah",
+      "label": "Protection and Ruqyah",
+      "type": "Azkar",
+      "count": 13
+    },
+    {
+      "key": "istighfar",
+      "label": "Istighfar",
+      "type": "Azkar",
+      "count": 14
+    },
+    {
+      "key": "salawat",
+      "label": "Salawat",
+      "type": "Azkar",
+      "count": 5
+    },
+    {
+      "key": "kalima",
+      "label": "Kalima",
+      "type": "Kalima",
+      "count": 6
+    }
+  ],
+  "cities": [
+    "auto",
+    "riyadh",
+    "jeddah",
+    "makkah",
+    "madinah",
+    "dammam"
+  ],
+  "main_categories": [
+    {
+      "key": "azkar",
+      "label": "Azkar",
+      "count": 75
+    },
+    {
+      "key": "dua",
+      "label": "Dua",
+      "count": 112
+    },
+    {
+      "key": "kalima",
+      "label": "Kalima",
+      "count": 6
+    }
+  ],
+  "default_flow": "mixed",
+  "mixed_flow_order": [
+    "Azkar",
+    "Dua",
+    "Kalima"
+  ],
+  "content_version": "R02.07",
+  "last_updated": "07-Jun-2026",
+  "content_contexts": [
+    {
+      "key": "after_salah_azkar",
+      "label": "After Fard Salah Azkar"
+    },
+    {
+      "key": "morning_azkar",
+      "label": "Morning Azkar"
+    },
+    {
+      "key": "evening_azkar",
+      "label": "Evening Azkar"
+    },
+    {
+      "key": "before_sleep_azkar",
+      "label": "Before Sleep Azkar"
+    },
+    {
+      "key": "travel_duas",
+      "label": "Travel Duas"
+    },
+    {
+      "key": "rain_duas",
+      "label": "Rain Duas"
+    },
+    {
+      "key": "illness_duas",
+      "label": "Illness Duas"
+    },
+    {
+      "key": "hardship_duas",
+      "label": "Hardship Duas"
+    },
+    {
+      "key": "protection_ruqyah",
+      "label": "Protection Azkar"
+    },
+    {
+      "key": "home_duas",
+      "label": "Home Entry and Exit Duas"
+    },
+    {
+      "key": "masjid_duas",
+      "label": "Masjid Entry and Exit Duas"
+    },
+    {
+      "key": "food_drink_duas",
+      "label": "Food and Drink Duas"
+    },
+    {
+      "key": "waking_duas",
+      "label": "Waking Duas"
+    },
+    {
+      "key": "istighfar",
+      "label": "Istighfar"
+    },
+    {
+      "key": "salawat",
+      "label": "Durood and Salawat"
+    },
+    {
+      "key": "quranic_duas",
+      "label": "Quranic Duas"
+    },
+    {
+      "key": "daily_life_duas",
+      "label": "Hadith Duas"
+    },
+    {
+      "key": "kalima",
+      "label": "Six Kalimas"
+    }
+  ]
+}
